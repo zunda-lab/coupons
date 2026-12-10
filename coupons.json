@@ -1,6 +1,17 @@
 {
-  "updated": "2026-11-21T23:14:46Z",
+  "updated": "2026-12-10T02:55:47Z",
   "coupons": [
+    {
+      "product": "udemy",
+      "course_id": "7323717",
+      "course_name": "【爆速AI駆動開発】ClaudeCodeでStreamlitをおまかせ開発！デグレしない投資分析ツール育成ハンズオン",
+      "url": "https://www.udemy.com/course/aiclaudecodestreamlit/?couponCode=CCST-YT-SALE261210",
+      "price": 1500,
+      "currency": "JPY",
+      "limit": null,
+      "start": "2026-12-10T07:00:00Z",
+      "end": "2027-01-10T07:00:00Z"
+    },
     {
       "product": "udemy",
       "course_id": "7323717",
@@ -16,12 +27,34 @@
       "product": "udemy",
       "course_id": "7323707",
       "course_name": "【爆速AI駆動開発】ClaudeCodeでDjangoをおまかせ開発！機能追加でもデグレしないWebアプリ育成ハンズオン",
+      "url": "https://www.udemy.com/course/aiclaudecodedjango/?couponCode=CCDJ-YT-SALE261210",
+      "price": 1500,
+      "currency": "JPY",
+      "limit": null,
+      "start": "2026-12-10T07:00:00Z",
+      "end": "2027-01-10T07:00:00Z"
+    },
+    {
+      "product": "udemy",
+      "course_id": "7323707",
+      "course_name": "【爆速AI駆動開発】ClaudeCodeでDjangoをおまかせ開発！機能追加でもデグレしないWebアプリ育成ハンズオン",
       "url": "https://www.udemy.com/course/aiclaudecodedjango/?couponCode=CCDJ-YT-SALE261112",
       "price": 1500,
       "currency": "JPY",
       "limit": null,
       "start": "2026-11-12T07:00:00Z",
       "end": "2026-12-13T07:00:00Z"
+    },
+    {
+      "product": "udemy",
+      "course_id": "7250695",
+      "course_name": "【爆速AI駆動開発】ClaudeCodeでほったらかし！テスト駆動開発で完成判定する新時代のPython開発ハンズオン",
+      "url": "https://www.udemy.com/course/aiclaudecodepython/?couponCode=CCPY-YT-SALE261210",
+      "price": 1500,
+      "currency": "JPY",
+      "limit": null,
+      "start": "2026-12-10T07:00:00Z",
+      "end": "2027-01-10T07:00:00Z"
     },
     {
       "product": "udemy",
