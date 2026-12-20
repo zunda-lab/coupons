@@ -119,14 +119,23 @@
   const WEEK = ["日", "月", "火", "水", "木", "金", "土"];
 
   // 来た道：?from= の印 → 来る前のページ → そのほか（tracking_plan.md）
+  const HOSTS = {
+    note: ["note.com"],
+    youtube: ["youtube.com", "youtu.be"],
+    x: ["x.com", "twitter.com", "t.co"],
+    threads: ["threads.com", "threads.net"],
+    instagram: ["instagram.com"],
+    facebook: ["facebook.com"],
+    tiktok: ["tiktok.com"],
+    line: ["line.me"],
+  };
   const FROM = (() => {
     const tag = new URLSearchParams(location.search).get("from");
-    if (tag === "note" || tag === "youtube") return tag;
+    if (Object.hasOwn(HOSTS, tag)) return tag;
     let host = "";
     try { host = new URL(document.referrer).hostname; } catch (e) {}
-    if (host === "note.com" || host.endsWith(".note.com")) return "note";
-    if (/(^|\.)youtube\.com$/.test(host) || host === "youtu.be") return "youtube";
-    return "other";
+    const hit = Object.entries(HOSTS).find(([, hs]) => hs.some(h => host === h || host.endsWith("." + h)));
+    return hit ? hit[0] : "other";
   })();
 
   // Umami の読み込みが遅れても、ブロックされても、ページは止めない
